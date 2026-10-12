@@ -129,4 +129,6 @@ Stickers, cheat sheet, and cover artwork: [`Dist/stuff/`](https://github.com/ITI
 
 *Author: Alistair Johnson · ORCID [0009-0007-2194-0850](https://orcid.org/0009-0007-2194-0850) · Independent Researcher, Zurich*
 
+*Licences: text, papers, books and figures [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · code and Lean proofs [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)*
+
 </div>
