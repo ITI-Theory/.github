@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://iti-theory.github.io/Dist/soma-field-operator/">
+<a href="https://www.t-theory.org/app/">
   <img src="./soma-field-operator.png" alt="[T]-Theory Soma Field Operator: a human-shaped 11D field map" width="860" />
 </a>
 
@@ -10,7 +10,7 @@
 
 *Universal Somatic Field · formal proof · quantum experiment · fractal programme · live field visualisation*
 
-[OPEN THE SOMA FIELD OPERATOR](https://iti-theory.github.io/Dist/soma-field-operator/)
+[OPEN THE SOMA MACHINE](https://www.t-theory.org/app/) · [t-theory.org](https://www.t-theory.org)
 
 </div>
 
@@ -25,7 +25,7 @@
 | **Soma Field Theory** | The formal research engine: field dynamics, Lean 4 proofs, experiments, papers, and datasets. |
 | **[T]-Theory** | The live cultural system: projection, music, body-scale field visualisation, and the Hologram World. |
 
-The [Soma Field Operator](https://iti-theory.github.io/Dist/soma-field-operator/) is the shared visual template: a human-shaped 11D field map where soma, nervous system, limbic coupling, and cortex become live controllable layers.
+The [Soma Machine](https://www.t-theory.org/app/) is the shared visual template: a human-shaped 11D field map where soma, nervous system, limbic coupling, and cortex become live controllable layers.
 
 ---
 
@@ -82,14 +82,19 @@ Read the programme as one volume or explore its individual field domains through
 
 ## Formal Verification
 
-The core theorems are machine-checked in **Lean 4** with zero sorries and zero extra axioms:
+The programme's own Lean 4 proofs build in full with no `sorry`, and none rests on a placeholder.
+Axioms remain, and they are named: results that use them are derived under those assumptions, not
+facts about the world. What the kernel checks is the mathematics of the map; whether the map fits
+the world is a separate, open question.
 
-- **Correspondence Principle** — FM-HN reduces to Hopfield 1982 at zero somatic stress
-- **Causality** — the retarded propagator is causal (Temporal Dynamics paper)
-- **OS Axioms** — free-field USF satisfies all 5 Osterwalder–Schrader axioms (P14, 2026)
-  → The USF is the first emotional dynamics model proved to be a valid Euclidean QFT
-- **BFSS Isomorphism** — structural identification with the matrix model
-- **Scale Invariance** — proved for the full 20-level Zoom Operator hierarchy
+- **Correspondence Principle**: the field-modulated Hopfield network reduces to Hopfield 1982 at
+  zero somatic stress
+- **Causality**: the retarded propagator is causal (Temporal Dynamics paper)
+- **Osterwalder–Schrader**: the free Gaussian field satisfies all five OS axioms, by applying
+  OSforGFF's theorems (Douglas et al. 2026); identifying that field with the USF is interpretive
+- **Scale structure**: the Zoom Operator's level hierarchy, as a formal structure
+
+Labels and their meaning: [THEORY-STATUS](https://github.com/ITI-Theory/U/blob/main/docs/agent/THEORY-STATUS.md).
 
 Proof repository: [`ITI-Theory/U`](https://github.com/ITI-Theory/U) → `paper/proofs/`
 
@@ -107,7 +112,7 @@ Stickers, cheat sheet, and cover artwork: [`Dist/stuff/`](https://github.com/ITI
 
 | Item | What it is |
 |---|---|
-| `ttheory-cheatsheet.pdf` | One-page mathematical reference card — master equation, propagator, OS axioms |
+| `ttheory-cheatsheet.pdf` | One-page mathematical reference card: master equation, propagator, OS axioms |
 | `t-theory-sticker.png` | Die-cut sticker design (90 mm or 50 mm circle) |
 | `soma-field-operator/` | Live 11D human field-map prototype and paper-frame exporter |
 
