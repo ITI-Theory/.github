@@ -27,6 +27,14 @@
 
 The [Soma Machine](https://www.t-theory.org/app/) is the shared visual template: a human-shaped 11D field map where soma, nervous system, limbic coupling, and cortex become live controllable layers.
 
+**Three products, one package** (the release is in preparation):
+
+| Product | What it is |
+|---|---|
+| **USF**, the theory | The papers and books: the research record below, the fifteen domain books, the course. |
+| **USM**, the Soma Machine | The theory made visible, from the whole person to the cosmos: [open it](https://www.t-theory.org/app/). |
+| **USC**, the Universal Semantic Compiler | Sherlock and its tools: what each document claims, compiled and checked in Lean 4 against itself, the other documents, the programme's proofs and OpenCyc. In VS Code as *[T]-Theory Explorer*, and in Neovim. |
+
 ---
 
 ## Start Here
@@ -122,7 +130,7 @@ Stickers, cheat sheet, and cover artwork: [`Dist/stuff/`](https://github.com/ITI
 
 | Repo | Purpose |
 |---|---|
-| [`U`](https://github.com/ITI-Theory/U) | Main research repo — papers, Lean 4 proofs, quantum experiment |
+| [`U`](https://github.com/ITI-Theory/U) | Main research repo — papers, books, Lean 4 proofs, quantum experiment, the Soma Machine, Sherlock (USC) and the editor extensions |
 | [`Dist`](https://github.com/ITI-Theory/Dist) | Distribution — all PDFs, print files, Zenodo runbook |
 | [`T.Dot`](https://github.com/ITI-Theory/T.Dot) | HAL command router, device bootstrap |
 | [`T.Ops`](https://github.com/ITI-Theory/T.Ops) | Standards, architecture docs |
